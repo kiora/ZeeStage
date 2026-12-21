@@ -9,6 +9,10 @@
 根据车辆硬件自制游戏 Cinderkeep，原始画稿近百兆，对车把的上、下、back、set 四键进行深入定制优化，方便游玩
 <img width="1024" height="600" alt="Cinderkeep" src="https://github.com/user-attachments/assets/d03d87a3-8c54-4ef8-bae2-669bc0cf6acf" />
 
+
+
+新增功能细节反复打磨，只为更好的使用体验：
+
 CarPlay全屏显示，支持图标按需显示及指定任意屏幕位置，位置精确到1px
 <img width="1320" height="1642" alt="ZeeStage-CarPlay-icon-list" src="https://github.com/user-attachments/assets/e0a232b7-409a-43d5-bd2d-bcca22de59b4" />
 
