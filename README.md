@@ -11,7 +11,10 @@
 
 
 
-新增功能细节反复打磨，只为更好的使用体验：
+
+
+
+功能细节反复打磨，只为更好的使用体验：
 
 CarPlay全屏显示，支持图标按需显示及指定任意屏幕位置，位置精确到1px
 <img width="1320" height="1642" alt="ZeeStage-CarPlay-icon-list" src="https://github.com/user-attachments/assets/e0a232b7-409a-43d5-bd2d-bcca22de59b4" />
