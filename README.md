@@ -1,12 +1,7 @@
 # ZeeStage
 极核仪表程序运行框架（zeestaged + 视图插件，.zs 程序包）
 
-
-
 https://github.com/user-attachments/assets/79bc455c-1ba9-47df-986d-3a929422a27b
-
-
-<img width="1637" height="960" alt="ZeeStage flash" src="https://github.com/user-attachments/assets/8987843d-e5c4-4e8a-9809-7687bff3e5a7" />
 
 CarPlay全屏显示，支持图标按需显示及指定任意屏幕位置，位置精确到1px
 <img width="1320" height="1642" alt="ZeeStage-CarPlay-icon-list" src="https://github.com/user-attachments/assets/e0a232b7-409a-43d5-bd2d-bcca22de59b4" />
