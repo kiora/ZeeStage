@@ -3,7 +3,7 @@
 程序，或许可以平替；
 但是审美，无法平替！
 
-新增功能菜单延续官方布局，显示不突兀
+新增功能菜单延续官方布局及显示，图标及背景全部重新制作，显示不突兀
 <img width="1024" height="600" alt="ZeeStage-Menu-Theme" src="https://github.com/user-attachments/assets/ea612c6c-f296-41fe-9f53-4bb4cc1a7b82" />
 <img width="1024" height="600" alt="Flash" src="https://github.com/user-attachments/assets/27517f88-16c3-441a-817a-68238c6f9d92" />
 
