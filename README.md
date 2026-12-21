@@ -10,6 +10,10 @@ CarPlay全屏显示，支持图标按需显示及指定任意屏幕位置，位�
 <img width="1024" height="600" alt="扫码连接" src="https://github.com/user-attachments/assets/4108857e-8830-4000-913e-5e67fbb3997a" />
 <img width="860" height="1864" alt="手机文件列表" src="https://github.com/user-attachments/assets/5bc19205-f447-475a-b74c-c8e7747db9da" />
 
+自制游戏CinderKeep，针对车把的上、下、back、set 四键进行深入定制优化
+<img width="1024" height="600" alt="Cinderkeep" src="https://github.com/user-attachments/assets/d03d87a3-8c54-4ef8-bae2-669bc0cf6acf" />
+
+
 
 
 
