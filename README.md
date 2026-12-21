@@ -1,7 +1,7 @@
 # ZeeStage
 
-程序 或许可以平替，
-但是审美 无法平替！
+程序，或许可以平替；
+但是审美，无法平替！
 
 新增功能菜单延续官方布局，显示不突兀
 <img width="1024" height="600" alt="ZeeStage-Menu-Theme" src="https://github.com/user-attachments/assets/ea612c6c-f296-41fe-9f53-4bb4cc1a7b82" />
