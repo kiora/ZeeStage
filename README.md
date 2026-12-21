@@ -6,7 +6,7 @@
 <img width="1024" height="600" alt="ZeeStage-Menu-Theme" src="https://github.com/user-attachments/assets/ea612c6c-f296-41fe-9f53-4bb4cc1a7b82" />
 <img width="1024" height="600" alt="Flash" src="https://github.com/user-attachments/assets/27517f88-16c3-441a-817a-68238c6f9d92" />
 
-根据车辆硬件自制游戏 Cinderkeep，原始画稿近百兆，对车把的上、下、back、set 四键进行深入定制优化，方便游玩
+根据车辆硬件自制游戏 Cinderkeep，原始画稿近百兆，对车把的up、down、back、set 四键进行深入定制优化，方便游玩
 <img width="1024" height="600" alt="Cinderkeep" src="https://github.com/user-attachments/assets/d03d87a3-8c54-4ef8-bae2-669bc0cf6acf" />
 
 
