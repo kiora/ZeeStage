@@ -24,6 +24,9 @@ CarPlay全屏显示，支持图标按需显示及指定任意屏幕位置，位�
 <img width="860" height="1864" alt="手机文件列表" src="https://github.com/user-attachments/assets/5bc19205-f447-475a-b74c-c8e7747db9da" />
 
 
+更多功能及细节持续打磨优化中...
+
+
 
 
 
